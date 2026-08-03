@@ -15,10 +15,10 @@ An end-to-end time-series analytics project on the Superstore retail dataset (20
 
 ## Key Findings (EDA)
 
-- **Highest-revenue category:** Technology (~$827K), narrowly ahead of Furniture (~$729K) and Office Supplies (~$705K)
-- **Most consistent regional growth:** East (YoY growth std dev ~0.018) — Central, West, and South swing far more year to year (std dev 0.25–0.37)
-- **Shipping time:** ~3.96 days company-wide on average; region isn't a meaningful differentiator (East fastest at 3.91 days, Central slowest at 4.07 days)
-- **Seasonality:** Strong and repeatable — November (~$87.5K avg) and December (~$80.4K avg) spike every year, February is the low (~$14.8K avg), September is a consistent secondary spike (~$75K avg)
+- **Highest-revenue category:** Technology (approx. $827K), narrowly ahead of Furniture (approx. $729K) and Office Supplies (approx. $705K)
+- **Most consistent regional growth:** East (YoY growth std dev approx. 0.018) — Central, West, and South swing far more year to year (std dev 0.25–0.37)
+- **Shipping time:** Approx. 3.96 days company-wide on average; region isn't a meaningful differentiator (East fastest at 3.91 days, Central slowest at 4.07 days)
+- **Seasonality:** Strong and repeatable — November (approx. $87.5K avg) and December (approx. $80.4K avg) spike every year, February is the low (approx. $14.8K avg), September is a consistent secondary spike (approx. $75K avg)
 
 ## Time Series Decomposition & Stationarity
 
